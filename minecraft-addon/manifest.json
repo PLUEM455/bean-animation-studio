@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Bean Easy Mining",
+    "description": "ขุดต้นไม้และกองแร่ทีเดียวด้วยการกดย่อ (Sneak)",
+    "uuid": "e88d4316-32fe-4775-a607-cd0da68f6bc0",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "a543be0b-32b2-4d26-920f-cd75233be1bc",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "cc6ebbe4-8210-4ee0-ab6d-ebad9a1a82c9",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    }
+  ]
+}
