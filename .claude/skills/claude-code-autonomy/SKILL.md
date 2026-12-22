@@ -64,6 +64,7 @@ description: Use when setting up or auditing a project's Claude Code configurati
 ```
 
 - **Sandbox** (หรือ `/sandbox`) กันสคริปต์และ dependencies เช่น `npm test` ที่แอบอ่าน `.env` แล้วส่งออก ครอบคลุมเฉพาะคำสั่ง shell และ child process **ไม่ครอบคลุม** การอ่านเขียนไฟล์ของ Claude, MCP server และ hooks
+- **ข้อยกเว้นสำคัญ:** cloud session ของ Anthropic (Claude Code on the web, scheduled task, Cowork) **ไม่มี command sandbox** กฎ `sandbox.filesystem` และ `sandbox.network` **ไม่ถูกบังคับใช้** ที่นั่น ให้ใช้ deny rules และจำกัด network access ของ environment แทน (จุดนี้เพิ่มจากเอกสารการตั้งค่าของ Claude Code ไม่ได้มาจากคลิป)
 - **Cloud session** เป็นเครื่องใหม่ที่มีแค่โค้ด รันต่อได้แม้ปิดเครื่องตัวเอง เก็บ API key เป็น network secret แต่สิ่งที่ push หรือส่งผ่าน connector ออกไปแล้วเรียกคืนไม่ได้ จึงยังต้องมี auto mode และ commit deny rules ไว้ใน repo
 
 ## 5. การตรวจว่าเสร็จจริง
