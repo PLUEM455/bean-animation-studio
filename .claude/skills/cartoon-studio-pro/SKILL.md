@@ -15,6 +15,16 @@ Same engine family as `cartoon-audio-short` (its kit is bundled in this skill fo
 - Never edit or re-time the voice. Picture is timed to it; each reaction lands 0-3 frames before its word.
 - Report only what was actually checked. If something could not be verified (e.g. audio cannot be heard), say so.
 
+## Production order (7 steps)
+Adapted from the README of github.com/mromidev/opus-5.6-workflow (made for Blender/Unreal films); mapped here to this 2.5D kit. These apply inside Stages 1-6 and never skip the storyboard approval.
+1. **Pictures first.** Settle how each scene should look (storyboard, reference stills) before building it. Image generation that costs money waits for approval.
+2. **Low-quality test.** Blocks and placeholder shapes only, to get camera, framing and movement right while a change still takes minutes. Show these as test frames, never as finished work.
+3. **Real motion.** Body motion first, then a little hand-held camera shake.
+4. **Real assets.** Replace blocks with the final cast and props. Scanned or third-party models need their licence checked and the artist credited.
+5. **Realism last.** Materials, cloth, light, lens blur, grain and grade.
+6. **Sound.** Real recordings where available, placed on the exact frame of each step or hit (Stage 5 mixing rules still apply).
+7. **Look, fix, repeat.** Open your own stills or contact sheet, fix what is wrong, and only then start the long render.
+
 ## Stage 0: Brief (ask, don't guess)
 Ask one focused question at a time until clear: topic and purpose, audience/platform, target length, narration language, tone, must-haves, banned content, and which libraries to use (meme sounds, meme images, 3D model library). If the user already gave these, write them back as a short note and invite correction.
 
